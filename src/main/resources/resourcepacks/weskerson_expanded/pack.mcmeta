@@ -1,0 +1,15 @@
+{
+  "pack": {
+    "description": {
+      "translate": "pack.vanilla_ideas.weskerson_expanded"
+    },
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      104,
+      0
+    ]
+  }
+}

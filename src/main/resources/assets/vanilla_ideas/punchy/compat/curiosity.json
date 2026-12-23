@@ -1,0 +1,46 @@
+{
+  "customGroups": [
+    {
+      "name": "CURIOSITY_HORNS",
+      "items": [
+        "vanilla_ideas:raiders_horn"
+      ]
+    }
+  ],
+  "item": {
+    "CURIOSITY_HORNS": {
+      "customAnimation": [
+        {
+          "type": "useitem",
+          "name": "use_horn",
+          "trigger_on_input": true,
+          "items": [
+            "vanilla_ideas:raiders_horn"
+          ]
+        },
+        {
+          "type": "inspect",
+          "name": "use_horn",
+          "items": [
+            "vanilla_ideas:raiders_horn"
+          ]
+        }
+      ]
+    }
+  },
+  "itemSpecific": {
+    "vanilla_ideas:raiders_horn": {
+      "customAnimation": [
+        {
+          "type": "useitem",
+          "name": "use_horn",
+          "trigger_on_input": true
+        },
+        {
+          "type": "inspect",
+          "name": "use_horn"
+        }
+      ]
+    }
+  }
+}

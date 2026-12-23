@@ -1,0 +1,16 @@
+Endersent Boss Assets Attribution & Licensing Notes
+===================================================
+
+1. Visual Reference, Proportions & Base Texture/Model:
+   - Based on the Endersent mob originally created for Minecraft Dungeons
+     by Mojang Studios and Double Eleven (3D character art: Ben Exell).
+   - Provided reference model (model.gltf) and textures from the user's
+     resource bundle were adapted directly into Minecraft Java Edition
+     native Box-UV EntityModel geometry and pixel-exact PNG textures.
+
+2. Audio & Music Assets:
+   - Sound effects (D6_sfx_mob_endersent*.ogg) and boss combat music
+     (Bgm_mob_eventEndermanPre/Loop/Post-001.ogg) originate from
+     Minecraft Dungeons (Mojang Studios / Double Eleven), included from the
+     user-provided resource folder for non-commercial mod use in accordance
+     with Minecraft EULA / Content Usage Guidelines.

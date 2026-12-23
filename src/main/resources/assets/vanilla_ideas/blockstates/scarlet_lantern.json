@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "vanilla_ideas:block/scarlet_lantern"
+    },
+    "hanging=true": {
+      "model": "vanilla_ideas:block/scarlet_lantern_hanging"
+    }
+  }
+}

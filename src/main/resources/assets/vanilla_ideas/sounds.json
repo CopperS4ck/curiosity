@@ -1,0 +1,150 @@
+{
+  "stone_mimic.clang": {"sounds":[{"name":"minecraft:item.shield.block","type":"event"}]},
+  "stone_mimic.burrow": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.burrow","sounds":[{"name":"minecraft:entity.silverfish.ambient","type":"event"}]},
+  "stone_mimic.breath": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.breath","sounds":[{"name":"vanilla_ideas:mimic/breath","attenuation_distance":6}]},
+  "stone_mimic.reveal": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.reveal","sounds":[{"name":"vanilla_ideas:mimic/reveal","attenuation_distance":18}]},
+  "stone_mimic.roll": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.roll","sounds":[{"name":"vanilla_ideas:mimic/roll","attenuation_distance":18}]},
+  "stone_mimic.attack": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.attack","sounds":[{"name":"vanilla_ideas:mimic/attack","attenuation_distance":18}]},
+  "stone_mimic.hurt": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.hurt","sounds":[{"name":"minecraft:block.stone.break","type":"event"},{"name":"vanilla_ideas:mimic/hurt","attenuation_distance":18}]},
+  "stone_mimic.death": {"subtitle":"subtitles.vanilla_ideas.stone_mimic.death","sounds":[{"name":"vanilla_ideas:mimic/death","attenuation_distance":18}]},
+  "fog_music": {
+    "sounds": [
+      {"name": "minecraft:music/game/key", "stream": true},
+      {"name": "minecraft:music/game/wet_hands", "stream": true},
+      {"name": "minecraft:music/game/sweden", "stream": true},
+      {"name": "minecraft:music/game/mice_on_venus", "stream": true}
+    ]
+  },
+  "soul_pickup": {"sounds": ["vanilla_ideas:amulet/soul_pickup"]},
+  "real_knife": {
+    "subtitle": "subtitles.vanilla_ideas.real_knife",
+    "sounds": [
+      "vanilla_ideas:real_knife"
+    ]
+  },
+  "bracer_block": {
+    "sounds": [
+      "vanilla_ideas:bracer/block_1",
+      "vanilla_ideas:bracer/block_2",
+      "vanilla_ideas:bracer/block_3",
+      "vanilla_ideas:bracer/block_4"
+    ],
+    "subtitle": "subtitles.vanilla_ideas.bracer_block"
+  },
+  "bracer_parry": {
+    "sounds": [
+      "vanilla_ideas:bracer/parry_1",
+      "vanilla_ideas:bracer/parry_2",
+      "vanilla_ideas:bracer/parry_3"
+    ],
+    "subtitle": "subtitles.vanilla_ideas.bracer_parry"
+  },
+  "endersent_ambient": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.ambient",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/idlevocal_001",
+      "vanilla_ideas:entity/endersent/idlevocal_002",
+      "vanilla_ideas:entity/endersent/idlevocal_003",
+      "vanilla_ideas:entity/endersent/idlevocal_004"
+    ]
+  },
+  "endersent_step": {
+    "sounds": [
+      "vanilla_ideas:entity/endersent/step_001",
+      "vanilla_ideas:entity/endersent/step_002",
+      "vanilla_ideas:entity/endersent/step_003",
+      "vanilla_ideas:entity/endersent/step_004",
+      "vanilla_ideas:entity/endersent/step_005",
+      "vanilla_ideas:entity/endersent/step_006"
+    ]
+  },
+  "endersent_attack": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.attack",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/attack1_001",
+      "vanilla_ideas:entity/endersent/attack1_002",
+      "vanilla_ideas:entity/endersent/attack1_003",
+      "vanilla_ideas:entity/endersent/attack1_004"
+    ]
+  },
+  "endersent_attack_alt": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.attack",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/attack2_001",
+      "vanilla_ideas:entity/endersent/attack2_002",
+      "vanilla_ideas:entity/endersent/attack2_003",
+      "vanilla_ideas:entity/endersent/attack2_004"
+    ]
+  },
+  "endersent_slam": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.slam",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/idlesmash_001",
+      "vanilla_ideas:entity/endersent/idlesmash_002",
+      "vanilla_ideas:entity/endersent/idlesmash_003",
+      "vanilla_ideas:entity/endersent/idlesmash_004"
+    ]
+  },
+  "endersent_teleport_smash": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.teleport",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/teleportsmash_001",
+      "vanilla_ideas:entity/endersent/teleportsmash_002",
+      "vanilla_ideas:entity/endersent/teleportsmash_003",
+      "vanilla_ideas:entity/endersent/teleportsmash_004"
+    ]
+  },
+  "endersent_counter": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.counter",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/deadlyescape_001",
+      "vanilla_ideas:entity/endersent/deadlyescape_002",
+      "vanilla_ideas:entity/endersent/deadlyescape_003",
+      "vanilla_ideas:entity/endersent/deadlyescape_004"
+    ]
+  },
+  "endersent_roar": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.roar",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/stun_001",
+      "vanilla_ideas:entity/endersent/stun_002",
+      "vanilla_ideas:entity/endersent/stun_003"
+    ]
+  },
+  "endersent_hurt": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.hurt",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/hurt_001",
+      "vanilla_ideas:entity/endersent/hurt_002",
+      "vanilla_ideas:entity/endersent/hurt_003",
+      "vanilla_ideas:entity/endersent/hurt_004",
+      "vanilla_ideas:entity/endersent/hurt_005",
+      "vanilla_ideas:entity/endersent/hurt_006",
+      "vanilla_ideas:entity/endersent/hurt_007",
+      "vanilla_ideas:entity/endersent/hurt_008"
+    ]
+  },
+  "endersent_death": {
+    "subtitle": "subtitles.vanilla_ideas.endersent.death",
+    "sounds": [
+      "vanilla_ideas:entity/endersent/death_001",
+      "vanilla_ideas:entity/endersent/death_002",
+      "vanilla_ideas:entity/endersent/death_003"
+    ]
+  },
+  "endersent_music_pre": {
+    "sounds": [
+      {"name": "vanilla_ideas:music/endersent/endersent_pre", "stream": true}
+    ]
+  },
+  "endersent_music_loop": {
+    "sounds": [
+      {"name": "vanilla_ideas:music/endersent/endersent_loop", "stream": true}
+    ]
+  },
+  "endersent_music_post": {
+    "sounds": [
+      {"name": "vanilla_ideas:music/endersent/endersent_post", "stream": true}
+    ]
+  }
+}

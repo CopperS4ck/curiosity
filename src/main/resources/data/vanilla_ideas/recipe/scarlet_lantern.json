@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "vanilla_ideas:scarlet_torch",
+    "X": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "id": "vanilla_ideas:scarlet_lantern"
+  }
+}

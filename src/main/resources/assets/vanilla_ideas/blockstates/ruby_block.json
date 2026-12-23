@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "vanilla_ideas:block/ruby_block"
+    }
+  }
+}

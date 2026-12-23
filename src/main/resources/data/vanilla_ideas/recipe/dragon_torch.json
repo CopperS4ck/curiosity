@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:dragon_breath",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "X",
+    "S"
+  ],
+  "result": {
+    "id": "vanilla_ideas:dragon_torch",
+    "count": 4
+  }
+}

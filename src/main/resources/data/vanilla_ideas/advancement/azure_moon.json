@@ -1,0 +1,25 @@
+{
+  "parent": "vanilla_ideas:scarlet_moon",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "vanilla_ideas:azure_moon_icon"
+      }
+    },
+    "title": {
+      "translate": "advancements.vanilla_ideas.azure_moon.title"
+    },
+    "description": {
+      "translate": "advancements.vanilla_ideas.azure_moon.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "witnessed_moon": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_slime_ball": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:slime_ball" }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipes": ["vanilla_ideas:fletching/slime_arrow"] }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_slime_ball"]],
+  "rewards": { "recipes": ["vanilla_ideas:fletching/slime_arrow"] }
+}

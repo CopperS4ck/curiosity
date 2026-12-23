@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " S "
+  ],
+  "key": {
+    "S": "vanilla_ideas:ruby_shard"
+  },
+  "result": {
+    "id": "vanilla_ideas:ruby"
+  }
+}

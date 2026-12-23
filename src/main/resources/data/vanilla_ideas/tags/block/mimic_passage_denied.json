@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bedrock",
+    "minecraft:barrier",
+    "minecraft:reinforced_deepslate",
+    "minecraft:slime_block",
+    "minecraft:honey_block",
+    "minecraft:tnt",
+    "minecraft:redstone_block",
+    "minecraft:bookshelf",
+    "minecraft:target",
+    "minecraft:spawner",
+    "minecraft:trial_spawner",
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian"
+  ]
+}

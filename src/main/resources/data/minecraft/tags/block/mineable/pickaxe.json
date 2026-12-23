@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "vanilla_ideas:ruby_ore",
+    "vanilla_ideas:ruby_block",
+    "vanilla_ideas:ruby_stone_ore",
+    "vanilla_ideas:ruby_deepslate_ore",
+    "vanilla_ideas:scarlet_dust_block",
+    "vanilla_ideas:levethite_block",
+    "vanilla_ideas:scarlet_lantern",
+    "vanilla_ideas:levethite_lantern",
+    "vanilla_ideas:dragon_lantern",
+    "vanilla_ideas:pale_mossy_cobblestone",
+    "vanilla_ideas:pale_mossy_cobblestone_stairs",
+    "vanilla_ideas:pale_mossy_cobblestone_slab",
+    "vanilla_ideas:pale_mossy_cobblestone_wall",
+    "vanilla_ideas:pale_mossy_stone_bricks",
+    "vanilla_ideas:pale_mossy_stone_brick_stairs",
+    "vanilla_ideas:pale_mossy_stone_brick_slab",
+    "vanilla_ideas:pale_mossy_stone_brick_wall",
+    "vanilla_ideas:red_mossy_cobblestone",
+    "vanilla_ideas:red_mossy_cobblestone_stairs",
+    "vanilla_ideas:red_mossy_cobblestone_slab",
+    "vanilla_ideas:red_mossy_cobblestone_wall",
+    "vanilla_ideas:red_mossy_stone_bricks",
+    "vanilla_ideas:red_mossy_stone_brick_stairs",
+    "vanilla_ideas:red_mossy_stone_brick_slab",
+    "vanilla_ideas:red_mossy_stone_brick_wall",
+    "vanilla_ideas:crystal_cage"
+  ]
+}

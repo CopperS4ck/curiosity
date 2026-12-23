@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "vanilla_ideas:gale_arrow",
+    "vanilla_ideas:explosive_arrow",
+    "vanilla_ideas:torch_arrow",
+    "vanilla_ideas:prismarine_arrow",
+    "vanilla_ideas:pouch_arrow",
+    "vanilla_ideas:slime_arrow"
+  ]
+}

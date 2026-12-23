@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "vanilla_ideas:real_knife_name",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "vanilla_ideas:item/real_knife"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "vanilla_ideas:item/venom_fang"
+    }
+  }
+}

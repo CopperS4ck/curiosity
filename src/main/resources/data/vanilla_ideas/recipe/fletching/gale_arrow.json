@@ -1,0 +1,10 @@
+{
+  "type": "vanilla_ideas:fletching",
+  "fletching": "minecraft:feather",
+  "shaft": "minecraft:breeze_rod",
+  "tip": "minecraft:flint",
+  "result": {
+    "id": "vanilla_ideas:gale_arrow",
+    "count": 4
+  }
+}

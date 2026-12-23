@@ -1,0 +1,10 @@
+{
+  "type": "vanilla_ideas:fletching",
+  "fletching": "minecraft:feather",
+  "shaft": "minecraft:stick",
+  "tip": "minecraft:torch",
+  "result": {
+    "id": "vanilla_ideas:torch_arrow",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "require_config": "colored_lights:torch_glow",
+  "targets": [
+    "vanilla_ideas:dragon_torch"
+  ],
+  "particle_emitters": [
+    {
+      "particle": "colored_lights:torch_glow",
+      "spawn_location": "lower_corner",
+      "x": "0.5",
+      "z": "0.5",
+      "red": "0.82",
+      "green": "0.29",
+      "blue": "1",
+      "y": "0.625"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+import groovy.json.JsonOutput
+
+def output = layout.buildDirectory.dir('generated/mossyRecipes')
+def templates = fileTree('src/main/resources') {
+    include 'assets/vanilla_ideas/**/pale_mossy_cobblestone*.json'
+    include 'data/vanilla_ideas/loot_table/blocks/pale_mossy_cobblestone*.json'
+}
+def generateMossyRecipes = tasks.register('generateMossyRecipes') {
+    group = 'build'
+    description = 'Generates recipes, unlocks, models, loot and tags for the mossy block families.'
+    inputs.file(layout.projectDirectory.file('gradle/mossy-recipes.gradle'))
+    inputs.files(templates).withPathSensitivity(PathSensitivity.RELATIVE)
+    outputs.dir(output)
+
+    doLast {
+        File resources = output.get().asFile
+        File data = new File(resources, 'data/vanilla_ideas')
+        def write = { String relative, Map value ->
+            File target = new File(data, relative)
+            target.parentFile.mkdirs()
+            target.setText(JsonOutput.prettyPrint(JsonOutput.toJson(value)) + '\n', 'UTF-8')
+        }
+        def recipe = { String name, Map recipeData, String ingredient ->
+            String id = "vanilla_ideas:${name}"
+            write("recipe/${name}.json", recipeData)
+            write("advancement/recipes/building_blocks/${name}.json", [
+                parent: 'minecraft:recipes/root',
+                criteria: [
+                    has_ingredient: [trigger: 'minecraft:inventory_changed', conditions: [items: [[items: ingredient]]]],
+                    has_recipe: [trigger: 'minecraft:recipe_unlocked', conditions: [recipes: id]]
+                ],
+                requirements: [['has_ingredient', 'has_recipe']],
+                rewards: [recipes: [id]]
+            ])
+        }
+        def mossTypes = [pale: 'minecraft:pale_moss_block', red: 'vanilla_ideas:red_moss_block']
+        def stoneTypes = [cobblestone: 'cobblestone', stone_bricks: 'stone_brick']
+        def variants = [
+            slab: [pattern: ['###'], count: 6, cutCount: 2],
+            stairs: [pattern: ['#  ', '## ', '###'], count: 4, cutCount: 1],
+            wall: [pattern: ['###', '###'], count: 6, cutCount: 1]
+        ]
+        def blockTags = [slabs: [], stairs: [], walls: []]
+        mossTypes.each { color, moss ->
+            stoneTypes.each { stone, singular ->
+                String base = "${color}_mossy_${stone}"
+                String stoneId = "minecraft:${stone}"
+                String mossyId = "vanilla_ideas:${base}"
+                recipe(base, [type: 'minecraft:crafting_shapeless', ingredients: [stoneId, moss],
+                    result: [id: mossyId, count: 1]], color == 'red' ? moss : stoneId)
+                variants.each { shape, variant ->
+                    String name = "${color}_mossy_${singular}_${shape}"
+                    String id = "vanilla_ideas:${name}"
+                    blockTags[shape == 'stairs' ? shape : shape + 's'].add(id)
+                    Map shaped = [type: 'minecraft:crafting_shaped', key: ['#': mossyId],
+                        pattern: variant.pattern, result: [id: id, count: variant.count]]
+                    if (shape != 'wall') shaped.category = 'building'
+                    recipe(name, shaped, mossyId)
+                    recipe("${name}_stonecutting", [type: 'minecraft:stonecutting', ingredient: mossyId,
+                        result: [id: id, count: variant.cutCount]], mossyId)
+                }
+                if (base != 'pale_mossy_cobblestone') {
+                    String shapePrefix = "${color}_mossy_${singular}_"
+                    templates.visit { entry ->
+                        if (!entry.directory) {
+                            def replaceFamily = { String text ->
+                                text.replace('pale_mossy_cobblestone_', shapePrefix)
+                                    .replace('pale_mossy_cobblestone', base)
+                            }
+                            File target = new File(resources, replaceFamily(entry.path))
+                            target.parentFile.mkdirs()
+                            target.setText(replaceFamily(entry.file.getText('UTF-8')), 'UTF-8')
+                        }
+                    }
+                }
+            }
+        }
+        blockTags.each { tag, values ->
+            File target = new File(resources, "data/minecraft/tags/block/${tag}.json")
+            target.parentFile.mkdirs()
+            target.setText(JsonOutput.prettyPrint(JsonOutput.toJson([replace: false, values: values])) + '\n', 'UTF-8')
+        }
+    }
+}
+
+sourceSets.main.resources.srcDir(generateMossyRecipes)

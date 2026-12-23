@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:shield",
+    "vanilla_ideas:golden_bracer",
+    {
+      "id": "#c:tools/shield",
+      "required": false
+    },
+    {
+      "id": "#c:shields",
+      "required": false
+    }
+  ]
+}

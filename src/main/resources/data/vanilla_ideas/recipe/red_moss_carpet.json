@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": "vanilla_ideas:red_moss_block"
+  },
+  "result": {
+    "id": "vanilla_ideas:red_moss_carpet",
+    "count": 3
+  }
+}

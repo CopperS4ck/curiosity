@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "vanilla_ideas:block/levethite_wall_torch"
+    },
+    "facing=north": {
+      "model": "vanilla_ideas:block/levethite_wall_torch",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "vanilla_ideas:block/levethite_wall_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "vanilla_ideas:block/levethite_wall_torch",
+      "y": 180
+    }
+  }
+}

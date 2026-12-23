@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_feather": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:feather" }] }
+    },
+    "has_flint": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:flint" }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipes": ["vanilla_ideas:fletching/arrow"] }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_feather", "has_flint"]],
+  "rewards": { "recipes": ["vanilla_ideas:fletching/arrow"] }
+}

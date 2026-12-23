@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "vanilla_ideas:block/soul_pale_jack_o_lantern",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "vanilla_ideas:block/soul_pale_jack_o_lantern"
+    },
+    "facing=south": {
+      "model": "vanilla_ideas:block/soul_pale_jack_o_lantern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "vanilla_ideas:block/soul_pale_jack_o_lantern",
+      "y": 270
+    }
+  }
+}

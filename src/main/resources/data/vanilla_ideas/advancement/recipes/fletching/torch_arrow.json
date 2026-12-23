@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_torch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:torch" }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipes": ["vanilla_ideas:fletching/torch_arrow"] }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_torch"]],
+  "rewards": { "recipes": ["vanilla_ideas:fletching/torch_arrow"] }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:potion",
+    "potion_contents": {
+      "potions": "minecraft:strength"
+    }
+  },
+  "output": {
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_strength"
+      },
+      "minecraft:potion_duration_scale": 1.5
+    },
+    "id": "minecraft:potion"
+  },
+  "reagent": {
+    "item": "vanilla_ideas:scarlet_dust"
+  }
+}

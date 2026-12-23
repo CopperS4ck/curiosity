@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "vanilla_ideas:ruby_ore",
+    "vanilla_ideas:ruby_stone_ore",
+    "vanilla_ideas:ruby_deepslate_ore"
+  ]
+}

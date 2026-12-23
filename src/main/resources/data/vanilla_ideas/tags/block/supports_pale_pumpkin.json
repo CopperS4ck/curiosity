@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:supports_pumpkin_stem_fruit",
+    "minecraft:pale_moss_block"
+  ]
+}

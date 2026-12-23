@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla_ideas_tests",
+  "version": "1.0.0",
+  "name": "Vanilla ideas GameTests",
+  "entrypoints": {
+    "fabric-gametest": [
+      "io.github.vanillaideas.mimic.StoneMimicGameTest",
+      "io.github.vanillaideas.VenomFangGameTest",
+      "io.github.vanillaideas.FangCraftingGameTest",
+      "io.github.vanillaideas.GardenGameTest",
+      "io.github.vanillaideas.GauntletGameTest",
+      "io.github.vanillaideas.FletchingGameTest",
+      "io.github.vanillaideas.arrow.SpecialArrowGameTest",
+      "io.github.vanillaideas.arrow.FletchedArrowGameTest",
+      "io.github.vanillaideas.bracer.BracerGameTest",
+      "io.github.vanillaideas.mining.MiningGameTest",
+      "io.github.vanillaideas.raider.RaiderGameTest",
+      "io.github.vanillaideas.weather.FogWeatherGameTest",
+      "io.github.vanillaideas.moon.BloodMoonGameTest",
+      "io.github.vanillaideas.endersent.EndersentGameTest"
+    ],
+    "fabric-client-gametest": [
+      "io.github.vanillaideas.VanillaIdeasClientGameTest",
+      "io.github.vanillaideas.FletchingClientGameTest",
+      "io.github.vanillaideas.bracer.BracerClientGameTest",
+      "io.github.vanillaideas.moon.BloodMoonClientGameTest",
+      "io.github.vanillaideas.moon.BloodMoonNetworkGameTest"
+    ]
+  },
+  "depends": {
+    "vanilla_ideas": "*"
+  }
+}

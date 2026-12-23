@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "vanilla_ideas:block/levethite_lantern"
+    },
+    "hanging=true": {
+      "model": "vanilla_ideas:block/levethite_lantern_hanging"
+    }
+  }
+}

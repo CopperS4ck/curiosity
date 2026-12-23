@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla_ideas",
+  "version": "${version}",
+  "name": "Curiosity",
+  "icon": "assets/vanilla_ideas/icon.png",
+  "description": "A Vanilla+ mod adding features that blend naturally into Minecraft and felt useful or interesting to include.",
+  "authors": [
+    "CopperS4ck"
+  ],
+  "contact": {
+    "sources": "https://github.com/CopperS4ck/curiosity",
+    "issues": "https://github.com/CopperS4ck/curiosity/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.vanillaideas.VanillaIdeas"
+    ],
+    "client": [
+      "io.github.vanillaideas.client.VanillaIdeasClient"
+    ],
+    "modmenu": [
+      "io.github.vanillaideas.client.config.IdeasModMenu"
+    ]
+  },
+  "mixins": [
+    "vanilla_ideas.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/v4FH5ynnXK"
+      }
+    }
+  }
+}

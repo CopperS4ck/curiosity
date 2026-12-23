@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rabbit_hide": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:rabbit_hide" }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipes": ["vanilla_ideas:fletching/pouch_arrow"] }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_rabbit_hide"]],
+  "rewards": { "recipes": ["vanilla_ideas:fletching/pouch_arrow"] }
+}

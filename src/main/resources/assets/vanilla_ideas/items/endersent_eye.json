@@ -1,0 +1,38 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_true": {
+      "type": "minecraft:condition",
+      "on_true": {
+        "type": "minecraft:condition",
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "vanilla_ideas:item/endersent_eye_search_view"
+        },
+        "on_false": {
+          "type": "minecraft:model",
+          "model": "vanilla_ideas:item/endersent_eye_search_idle"
+        },
+        "property": "vanilla_ideas:endersent_eye_viewing"
+      },
+      "on_false": {
+        "type": "minecraft:condition",
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "vanilla_ideas:item/endersent_eye_active_view"
+        },
+        "on_false": {
+          "type": "minecraft:model",
+          "model": "vanilla_ideas:item/endersent_eye_active_idle"
+        },
+        "property": "vanilla_ideas:endersent_eye_viewing"
+      },
+      "property": "vanilla_ideas:endersent_eye_search"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "vanilla_ideas:item/endersent_eye"
+    },
+    "property": "vanilla_ideas:endersent_eye_active"
+  }
+}

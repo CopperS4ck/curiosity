@@ -1,0 +1,5 @@
+Soul Pickup, Soul Throw and Soul Hit by ToastHatter, sourced from Freesound.
+Edited for Vanilla Ideas with trimming, EQ, gain, fades and mono Vorbis encoding.
+https://freesound.org/people/ToastHatter/sounds/561188/
+https://freesound.org/people/ToastHatter/sounds/561543/
+https://freesound.org/people/ToastHatter/sounds/561544/

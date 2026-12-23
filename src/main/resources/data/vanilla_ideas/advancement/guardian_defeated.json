@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:story/follow_ender_eye",
+  "display": {
+    "icon": {
+      "id": "vanilla_ideas:endersent_eye"
+    },
+    "title": {
+      "translate": "advancements.vanilla_ideas.guardian_defeated.title"
+    },
+    "description": {
+      "translate": "advancements.vanilla_ideas.guardian_defeated.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_endersent": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

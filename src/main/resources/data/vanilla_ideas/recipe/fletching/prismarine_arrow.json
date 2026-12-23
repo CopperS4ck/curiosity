@@ -1,0 +1,10 @@
+{
+  "type": "vanilla_ideas:fletching",
+  "fletching": "minecraft:feather",
+  "shaft": "minecraft:stick",
+  "tip": "minecraft:prismarine_shard",
+  "result": {
+    "id": "vanilla_ideas:prismarine_arrow",
+    "count": 4
+  }
+}

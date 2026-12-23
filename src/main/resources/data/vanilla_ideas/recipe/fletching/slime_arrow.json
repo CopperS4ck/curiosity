@@ -1,0 +1,10 @@
+{
+  "type": "vanilla_ideas:fletching",
+  "fletching": "minecraft:feather",
+  "shaft": "minecraft:stick",
+  "tip": "minecraft:slime_ball",
+  "result": {
+    "id": "vanilla_ideas:slime_arrow",
+    "count": 4
+  }
+}

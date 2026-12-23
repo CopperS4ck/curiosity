@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "vanilla_ideas:scarlet_dust_block"
+  ],
+  "result": {
+    "id": "vanilla_ideas:scarlet_dust",
+    "count": 9
+  }
+}

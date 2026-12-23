@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "vanilla_ideas:last_stand",
+    "vanilla_ideas:agility",
+    "vanilla_ideas:wisdom",
+    "vanilla_ideas:stickiness",
+    "vanilla_ideas:counterattack"
+  ]
+}

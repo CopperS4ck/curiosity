@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:pickaxes",
+    "#minecraft:axes",
+    "#minecraft:shovels",
+    "#minecraft:hoes",
+    "#minecraft:enchantable/weapon",
+    "#minecraft:enchantable/lunge",
+    "#minecraft:enchantable/bow",
+    "#minecraft:enchantable/crossbow",
+    "#minecraft:enchantable/trident",
+    "#minecraft:enchantable/fishing",
+    "minecraft:shears",
+    "vanilla_ideas:venom_fang",
+    {"id": "#c:tools/shear", "required": false}
+  ]
+}

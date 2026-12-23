@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:splash_potion",
+    "potion_contents": {
+      "potions": "minecraft:poison"
+    }
+  },
+  "output": {
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_poison"
+      },
+      "minecraft:potion_duration_scale": 1.5
+    },
+    "id": "minecraft:splash_potion"
+  },
+  "reagent": {
+    "item": "vanilla_ideas:scarlet_dust"
+  }
+}

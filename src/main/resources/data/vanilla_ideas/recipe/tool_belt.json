@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SLS",
+    "C C",
+    "LIL"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "L": "minecraft:leather",
+    "C": "minecraft:rabbit_hide",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "vanilla_ideas:tool_belt",
+    "count": 1
+  }
+}

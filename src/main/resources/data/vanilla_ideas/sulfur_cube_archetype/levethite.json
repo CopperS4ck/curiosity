@@ -1,0 +1,42 @@
+{
+  "items": [
+    "vanilla_ideas:levethite_block"
+  ],
+  "attribute_modifiers": [
+    {
+      "amount": -1,
+      "attribute": "minecraft:knockback_resistance",
+      "id": "vanilla_ideas:levethite_knockback",
+      "operation": "add_value"
+    },
+    {
+      "amount": 0.15,
+      "attribute": "minecraft:bounciness",
+      "id": "vanilla_ideas:levethite_bounce",
+      "operation": "add_value"
+    },
+    {
+      "amount": -0.45,
+      "attribute": "minecraft:friction_modifier",
+      "id": "vanilla_ideas:levethite_friction",
+      "operation": "add_multiplied_total"
+    },
+    {
+      "amount": -0.75,
+      "attribute": "minecraft:gravity",
+      "id": "vanilla_ideas:levethite_gravity",
+      "operation": "add_multiplied_total"
+    }
+  ],
+  "buoyant": true,
+  "knockback_modifiers": {
+    "horizontal_power": 0.86,
+    "vertical_power": 0.83
+  },
+  "sound_settings": {
+    "hit_sound": "minecraft:entity.sulfur_cube.light.hit",
+    "push_sound": "minecraft:entity.sulfur_cube.light.push",
+    "push_sound_cooldown": 0.7,
+    "push_sound_impulse_threshold": 0.2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "vanilla_ideas:snowman",
+  "biomes": "#vanilla_ideas:has_structure/snowman",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}
+

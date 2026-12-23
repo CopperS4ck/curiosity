@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "LPL",
+    " L "
+  ],
+  "key": {
+    "R": "vanilla_ideas:scarlet_dust",
+    "L": "minecraft:lapis_lazuli",
+    "P": "vanilla_ideas:pale_jack_o_lantern"
+  },
+  "result": {
+    "id": "vanilla_ideas:night_jack_o_lantern"
+  }
+}

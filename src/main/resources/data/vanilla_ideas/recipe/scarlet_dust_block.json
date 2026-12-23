@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "vanilla_ideas:scarlet_dust"
+  },
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "vanilla_ideas:scarlet_dust_block",
+    "count": 1
+  }
+}

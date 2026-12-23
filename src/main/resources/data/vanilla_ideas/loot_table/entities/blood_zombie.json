@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "minecraft:entities/zombie"
+        }
+      ]
+    },
+    {
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.18
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vanilla_ideas:scarlet_dust"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "#vanilla_ideas:scarlet_zombie_bonus"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

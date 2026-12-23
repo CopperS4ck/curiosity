@@ -1,0 +1,284 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/bow"
+    },
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "real_arrow_tip:charge_type",
+      "cases": [
+        {
+          "when": "minecraft:spectral_arrow",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:use_duration",
+            "scale": 0.05,
+            "entries": [
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "real_arrow_tip:item/bow_pulling_1_spectral"
+                },
+                "threshold": 0.65
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "real_arrow_tip:item/bow_pulling_2_spectral"
+                },
+                "threshold": 0.9
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "real_arrow_tip:item/bow_pulling_0_spectral"
+            }
+          }
+        },
+        {
+          "when": "minecraft:tipped_arrow",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:use_duration",
+            "scale": 0.05,
+            "entries": [
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "real_arrow_tip:item/bow_pulling_1_tipped",
+                  "tints": [
+                    {
+                      "type": "real_arrow_tip:projectile",
+                      "default": -13083194
+                    }
+                  ]
+                },
+                "threshold": 0.65
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "real_arrow_tip:item/bow_pulling_2_tipped",
+                  "tints": [
+                    {
+                      "type": "real_arrow_tip:projectile",
+                      "default": -13083194
+                    }
+                  ]
+                },
+                "threshold": 0.9
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "real_arrow_tip:item/bow_pulling_0_tipped",
+              "tints": [
+                {
+                  "type": "real_arrow_tip:projectile",
+                  "default": -13083194
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:range_dispatch",
+        "property": "minecraft:use_duration",
+        "scale": 0.05,
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bow_pulling_1"
+            },
+            "threshold": 0.65
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bow_pulling_2"
+            },
+            "threshold": 0.9
+          }
+        ,
+{
+  "when": "vanilla_ideas:gale_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_gale_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_gale_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_gale_arrow"
+    }
+  }
+},
+{
+  "when": "vanilla_ideas:torch_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_torch_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_torch_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_torch_arrow"
+    }
+  }
+},
+{
+  "when": "vanilla_ideas:prismarine_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_prismarine_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_prismarine_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_prismarine_arrow"
+    }
+  }
+},
+{
+  "when": "vanilla_ideas:pouch_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_pouch_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_pouch_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_pouch_arrow"
+    }
+  }
+},
+{
+  "when": "vanilla_ideas:slime_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_slime_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_slime_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_slime_arrow"
+    }
+  }
+},
+{
+  "when": "vanilla_ideas:explosive_arrow",
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:use_duration",
+    "scale": 0.05,
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_1_explosive_arrow"
+        },
+        "threshold": 0.65
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "real_arrow_tip:item/bow_pulling_2_explosive_arrow"
+        },
+        "threshold": 0.9
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "real_arrow_tip:item/bow_pulling_0_explosive_arrow"
+    }
+  }
+}
+      ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bow_pulling_0"
+        }
+      }
+    }
+  }
+}

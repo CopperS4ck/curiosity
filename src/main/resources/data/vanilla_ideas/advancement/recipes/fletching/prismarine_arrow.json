@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_prismarine_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:prismarine_shard" }] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipes": ["vanilla_ideas:fletching/prismarine_arrow"] }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_prismarine_shard"]],
+  "rewards": { "recipes": ["vanilla_ideas:fletching/prismarine_arrow"] }
+}

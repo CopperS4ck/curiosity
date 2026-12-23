@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:forest_rock_can_place_on",
+    "minecraft:pale_moss_block",
+    "vanilla_ideas:red_moss_block"
+  ]
+}

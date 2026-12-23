@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:iron_nugget",
+    "T": "vanilla_ideas:dragon_torch"
+  },
+  "pattern": [
+    "XXX",
+    "XTX",
+    "XXX"
+  ],
+  "result": {
+    "id": "vanilla_ideas:dragon_lantern",
+    "count": 1
+  }
+}

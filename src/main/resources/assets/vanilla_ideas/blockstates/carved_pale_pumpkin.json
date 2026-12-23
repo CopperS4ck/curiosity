@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "vanilla_ideas:block/carved_pale_pumpkin",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "vanilla_ideas:block/carved_pale_pumpkin"
+    },
+    "facing=south": {
+      "model": "vanilla_ideas:block/carved_pale_pumpkin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "vanilla_ideas:block/carved_pale_pumpkin",
+      "y": 270
+    }
+  }
+}
