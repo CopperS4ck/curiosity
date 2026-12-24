@@ -1,9 +1,18 @@
-# Curiosity
+<p align="center">
+  <img src="src/main/resources/assets/vanilla_ideas/icon.png" width="128" alt="Curiosity" />
+</p>
 
-A Vanilla+ Fabric mod adding features that blend naturally into Minecraft and felt useful or interesting to include.
+<h1 align="center">Curiosity</h1>
 
-- [Discord](https://discord.gg/v4FH5ynnXK)
-- [Issue Tracker](https://github.com/CopperS4ck/curiosity/issues)
+<p align="center">
+  A Vanilla+ Fabric mod adding features that blend naturally into Minecraft and felt useful or interesting to include.
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/v4FH5ynnXK">Discord</a> ·
+  <a href="https://github.com/CopperS4ck/curiosity/issues">Issues</a> ·
+  <a href="https://github.com/CopperS4ck/curiosity/releases">Releases</a>
+</p>
 
 ## Requirements
 
@@ -14,20 +23,6 @@ A Vanilla+ Fabric mod adding features that blend naturally into Minecraft and fe
 
 Optional:
 - Mod Menu and Cloth Config for in-game configuration
-
-## Building
-
-```bash
-./gradlew build
-```
-
-On Windows:
-
-```powershell
-.\gradlew.bat build
-```
-
-The built jar will be in `build/libs/`.
 
 ## License
 
