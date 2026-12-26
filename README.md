@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/CopperS4ck/curiosity/wiki">Wiki</a> ·
-  <a href="https://discord.gg/v4FH5ynnXK">Discord</a> ·
+  <a href="https://discord.com/invite/MDv2N7ju3W">Discord</a> ·
   <a href="https://github.com/CopperS4ck/curiosity/issues">Issues</a> ·
   <a href="https://github.com/CopperS4ck/curiosity/releases">Releases</a>
 </p>
